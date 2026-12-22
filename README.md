@@ -1,0 +1,1 @@
+# TwitchTelegramManager-Privacy
